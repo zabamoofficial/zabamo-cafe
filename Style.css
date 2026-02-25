@@ -1,0 +1,64 @@
+body{
+    background: ;
+    color: black;
+    text-align:center;
+}
+/* Showcase */
+#showcase{
+  min-height:300px;
+  background:url('cafe.png') no-repeat;
+  background-position: center;
+  background-size: cover;
+  text-align:center;
+  color:#ffffff;
+}
+  .button_1{
+  height:20px;
+  background:#e8491d;
+  border:0;
+  padding-left: 40px;
+  padding-right:40px;
+  color:#ffffff;
+  text-align:center;
+  }
+  .dark{
+  padding:15px;
+  background:#35424a;
+  color:#ffffff;
+  margin-top:10px;
+  margin-bottom:10px;
+}
+
+
+.navbar {
+    background-color: #0d47a1;   /* Blue ya tech style */
+    padding: 15px;
+    text-align: center;
+}    
+.bg-text {
+    background-image: url('ZabamoInternet.png');
+    background-size: cover;
+    min-height: 200px;
+    color: black;
+}
+.img{
+    max-width:100;
+    height:auto;
+    background-image: url('ZabamoInternet.png');
+    background-size: cover;
+    min-height: 200px;
+    color: black;
+}
+.whatsapp-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #25D366;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+
+
